@@ -19,7 +19,7 @@ exception/   -> custom exceptions + GlobalExceptionHandler (@RestControllerAdvic
    ```sql
    CREATE DATABASE user_management_db;
    ```
-2. Update `src/main/resources/application.properties` with your PostgreSQL username/password.
+2. Set your database password: `export DB_PASSWORD=your_password` (change the username in `application.properties` if it isn't `postgres`).
 3. Run:
    ```
    mvn spring-boot:run
